@@ -3,7 +3,7 @@
 **Product Name:** StudyOS  
 **Full Name:** Academic Life Management System  
 **Document Version:** 1.0  
-**Status:** Initial Specification — Under Review
+Status: Approved — V1 Product Baseline
 
 ---
 
@@ -235,4 +235,52 @@ The Study Planner manages academic tasks and planned learning activities.
 
 ## Features
 
-- Create study
+- Create study# 27. Approved Product Decisions
+
+## PD-001 — Single-User, Local-First Architecture
+
+**Status:** Approved
+
+StudyOS V1 will operate as a single-user, local-first academic management application.
+
+### Requirements
+
+1. No account registration or authentication is required in V1.
+2. Core academic functionality must work without mandatory cloud connectivity.
+3. User data will be stored locally using a structured browser database.
+4. Users must have manual backup and restoration capabilities.
+5. The architecture must separate business logic from storage implementation.
+6. Future cloud synchronization and multi-device support must remain architecturally possible.
+7. No paid cloud infrastructure is required for V1.
+
+This decision does not prohibit future development of authentication, cloud storage, synchronization, or collaborative functionality.
+# 28. Academic Progress Measurement Model
+
+**Status:** Approved in principle
+
+StudyOS must maintain five independent academic progress dimensions.
+
+## 28.1 Coverage
+Measures how much of the syllabus or academic content has been covered.
+
+## 28.2 Learning
+Tracks the completion of lectures, conceptual learning, reading, and note-taking.
+
+## 28.3 Practice
+Tracks completed exercises, question attempts, accuracy, and practice performance.
+
+## 28.4 Revision
+Tracks scheduled revisions, completed revisions, overdue revisions, and revision consistency.
+
+## 28.5 Mastery
+Represents the student's demonstrated understanding and retention of academic content.
+
+## 28.6 Important Rules
+
+- These five dimensions must remain independently accessible.
+- Completing a lecture must not automatically mark a topic as mastered.
+- Completing practice must not automatically mark revision as completed.
+- Mastery must consider evidence from learning, practice, and revision.
+- The system must not fabricate progress values.
+- Overall progress summaries may be calculated separately, but must not replace individual measurements.
+- Progress calculation rules must be documented and consistently applied across the Dashboard and Analytics modules.
