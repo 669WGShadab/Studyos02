@@ -42,7 +42,7 @@ export default function SubjectView({ subject, onChange, onDelete }: {
 
   return (
     <section className="panel">
-      <h2>{subject.name}</h2>
+      <h2>Chapters</h2>
       <form className="task-form" onSubmit={add}>
         <input value={name} onChange={e => setName(e.target.value)} placeholder="New chapter name..." aria-label="Chapter name" />
         <button type="submit">Add chapter</button>
